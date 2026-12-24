@@ -17,7 +17,7 @@ This project was built using HTML, CSS, and JavaScript for client-side-only web 
 A stable internet connection and an up-to-date web browser.
 
 ## Installation
-This prototype requires no installation and is accessible through the GitHub public page: https://melonmuse.github.io/Recipe_App/
+This prototype requires no installation and is accessible through the GitHub public page: https://abeer-abushiekah.github.io/Recipe_App/
 
 ## Configuration
 None
